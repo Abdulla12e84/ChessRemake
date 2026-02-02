@@ -18,8 +18,8 @@ public class GamePanel extends JPanel implements Runnable {
     // SCREEN SETTINGS
 
 
-    public int screenWidth = 500; //tileSize * maxScreenCol; // 768 pixels
-    public int screenHeight = 500;//tileSize * maxScreenRow; // 576
+    public int screenWidth = 500; /
+    public int screenHeight = 500;
 
     // FPS
     int FPS = 60;
@@ -37,10 +37,7 @@ public class GamePanel extends JPanel implements Runnable {
 
 
     public long runTime;
-    // SetPlayer Default Position
-    //int playerX = 100;
-   // int playerY = 100;
-    //int playerSpeed = 4;
+
 
 
 
@@ -103,14 +100,13 @@ public class GamePanel extends JPanel implements Runnable {
             currentTime = System.nanoTime();
             timer += (currentTime - lastTime);
             lastTime = currentTime;
-            //System.out.println("The Game Loop is running");
 
-            // 1 UPDATE: update information such as character position
+
             now = System.nanoTime();
             deltaTime = (now - clock)/ 1_000_000_000.0;
             clock = now;
             update(deltaTime);
-            // 2 DRAW : StartDraw the screen with the updated information
+
             repaint();
 
             drawCount++;
@@ -233,3 +229,4 @@ public class GamePanel extends JPanel implements Runnable {
 
     }
 }
+
